@@ -1,3 +1,7 @@
+## 2.6.4
+
+- Using React Core v2.6.4
+
 ## 2.6.2
 
 - Using React Core v2.6.2
